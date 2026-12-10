@@ -76,7 +76,10 @@ strong {
     background-position: 0% 50%;
   }
 }
-
+.colophon {
+  margin: 2rem 0.25em;
+  font-size: 0.775rem;
+}
 .tagline {
   margin-top: 1rem;
   margin-left: 0.25rem;
@@ -144,6 +147,10 @@ strong {
 
 .footer_socials svg:hover {
   fill: rgb(255, 0, 212);
+}
+
+.mta p sup {
+  line-height: 0;
 }
 
 @media (max-width: 1000px) {
@@ -257,21 +264,14 @@ strong {
   font-style: italic;
 }
 
-.mta .project-credits {
-  margin-left: 1.2rem;
-}
-
-.mta .project-credits address {
-  margin: 0 0.25rem;
-  font-size: 0.775rem;
-}
-
 .mta .intro-emphasis {
   font-weight: 600;
 }
 
 .mta .footnote-ref {
   text-decoration: none;
+  font-size: 0.7rem;
+  color: #666;
 }
 
 .mta .trends-title {
@@ -366,14 +366,13 @@ strong {
   gap: 1rem;
   margin-top: 2rem;
   color: #3d3d3d;
-  font-size: 0.85rem;
+  font-size: 0.7rem;
 }
 
 .mta .footnotes sup {
   display: block;
-  margin: 0.35rem 2rem 0;
+  margin: 0 2rem;
   font-size: 0.85rem;
-  line-height: 1.4;
 }
 
 @media (max-width: 768px) {

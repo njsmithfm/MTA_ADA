@@ -94,13 +94,19 @@ def update_datawrapper_chart(chart_id, data, title):
         raise RuntimeError("DATAWRAPPER_TOKEN is not set")
 
     headers = {"Authorization": f"Bearer {DATAWRAPPER_TOKEN}"}
+    data_headers = {**headers, "Content-Type": "text/csv"}
     put_response = requests.put(
         f"https://api.datawrapper.de/v3/charts/{chart_id}/data",
-        headers=headers,
+        headers=data_headers,
         data=data.to_csv(index=False),
         timeout=30,
     )
-    put_response.raise_for_status()
+    if not put_response.ok:
+        raise requests.HTTPError(
+            f"Datawrapper rejected CSV for chart {chart_id} "
+            f"(HTTP {put_response.status_code}): {put_response.text}",
+            response=put_response,
+        )
 
     patch_response = requests.patch(
         f"https://api.datawrapper.de/v3/charts/{chart_id}",

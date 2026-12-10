@@ -6,7 +6,6 @@
     const script = document.createElement("script");
     script.src = "https://datawrapper.dwcdn.net/9oGDF/embed.js";
     script.defer = true;
-    script.charset = "utf-8";
     script.dataset.target = "#datawrapper-vis-9oGDF";
     document.head.appendChild(script);
   });
@@ -18,30 +17,6 @@
 <SiteShell {title}>
   <div class="mta">
     <h1>Assessing MTA Accessibility</h1>
-    <div class="about-text-list-items technologies">
-      <strong>Technologies:</strong> Python, Datawrapper, YAML, GitHub Actions
-    </div>
-    <div class="project-credits">
-      <address>
-        This project has benefitted from Ben Welsh's many excellent tutorials,
-        namely
-        <a href="https://palewi.re/docs/first-automated-chart/" target="_blank">
-          automating Datawrapper charts
-        </a>
-        and
-        <a
-          href="https://palewi.re/docs/go-big-with-github-actions/index.html"
-          target="_blank"
-        >
-          GitHub Actions
-        </a>. The small multiples below
-        <a href="https://github.com/njsmithfm/MTA_ADA" target="_blank">
-          update automatically each Monday
-        </a>
-        to extract any new data from the NYC Open Data portal using Python, Datawrapper's
-        API, and GitHub Actions.
-      </address>
-    </div>
 
     <p>
       <strong class="intro-emphasis">My dad's in a wheelchair.</strong>
@@ -105,20 +80,18 @@
       </div>
 
       <div class="small-multiples">
-        <h2 class="trends-title">
-          12-Month Operability Trends
-        </h2>
+        <h2 class="trends-title">12-Month Operability Trends</h2>
 
         <div class="chart">
           <iframe
-            title="12-Month ADA Operability Trend: Manhattan"
+            title="12-Month ADA Operability Trend: The Bronx"
             src="https://datawrapper.dwcdn.net/IJXO5/"
             loading="lazy"
           ></iframe>
         </div>
         <div class="chart">
           <iframe
-            title="12-Month ADA Operability Trend: Brooklyn"
+            title="12-Month ADA Operability Trend: Manhattan"
             src="https://datawrapper.dwcdn.net/3wJkX/"
             loading="lazy"
           ></iframe>
@@ -133,14 +106,14 @@
         </div>
         <div class="chart">
           <iframe
-            title="12-Month ADA Operability Trend: The Bronx"
+            title="12-Month ADA Operability Trend: Brooklyn"
             src="https://datawrapper.dwcdn.net/gcDaE/"
             loading="lazy"
           ></iframe>
         </div>
         <div class="chart">
           <iframe
-            title="12-Month ADA Operability Trend: Staten Island"
+            title="12-Month ADA Operability Trend: Systemwide"
             src="https://datawrapper.dwcdn.net/aveGu/"
             loading="lazy"
           ></iframe>
@@ -149,17 +122,17 @@
     </div>
 
     <p>
-      The sparklines next to the map above show the trends in each borough of
-      how often on average (calculated by minutes of operability in a
-      24-hour-day) the ADA-equipped stations in that borough are functioning,
-      expressed as a percentage. Recent lawsuits against the MTA
+      The borough sparklines next to the map above show how often on average
+      (calculated by minutes of operability in a 24-hour-day) the ADA-equipped
+      stations in that borough are functioning, expressed as a percentage.
+      Lawsuits against the MTA
       <a
         href="https://www.nycourts.gov/REPORTER/3dseries/2020/2020_03203.htm"
         target="_blank"
       >
-        allege that
+        have alleged that
       </a>
-      "over 80% of New York City's subway stations (360 out of 427) are not equipped
+      "nearly 80% of New York City's subway stations (360 out of 472) are not equipped
       with any vertical accessibility, other than stairs."<sup>
         <a class="footnote-ref" href="#fn-2">2</a>
       </sup>
@@ -221,7 +194,31 @@
         data.
       </sup>
 
-      <sup id="fn-2"><strong>2.</strong> Circa 2020.</sup>
+      <sup id="fn-2"><strong>2.</strong> From a 2018 complaint.</sup>
+    </div>
+
+    <hr style="margin-top:1.5rem" />
+
+    <div class="colophon">
+      <address>
+        This project has benefitted from Ben Welsh's many excellent tutorials,
+        namely
+        <a href="https://palewi.re/docs/first-automated-chart/" target="_blank">
+          automating Datawrapper charts
+        </a>
+        and
+        <a
+          href="https://palewi.re/docs/go-big-with-github-actions/index.html"
+          target="_blank"
+        >
+          GitHub Actions
+        </a>. The small multiples above
+        <a href="https://github.com/njsmithfm/MTA_ADA" target="_blank">
+          update automatically each Monday
+        </a>
+        to extract any new data from the NYC Open Data portal using Python, Datawrapper's
+        API, and GitHub Actions.
+      </address>
     </div>
   </div>
 </SiteShell>
