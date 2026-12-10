@@ -1,9 +1,54 @@
-# MTA_ADA
+# sv
 
-Repo of python & datawrapper automations for a dashboard on MTA ADA-accessible subway stations and their rates of operability (availability to users), which you can read about [here](https://njsmithfm.github.io/MTA_ADA.html).
-It includes the most-recent 6 months of data as small multiples, which I automated using the Datawrapper API and GitHub Actions. I thank Ben Welsh for his numerous tutorials, and in this project I used his documentation on [Python together with the Datawrapper API](https://palewi.re/docs/first-automated-chart).
+Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 
-Datasets included:
+## Creating a project
 
-- [MTA Subway Accessible Station Platform Availability: Beginning 2018](https://dev.socrata.com/foundry/data.ny.gov/thh2-syn7)
-- [MTA Subway Stations](https://data.ny.gov/Transportation/MTA-Subway-Stations/39hk-dx4f/about_data)
+If you're seeing this, you've probably already done this step. Congrats!
+
+```sh
+# create a new project
+npx sv create my-app
+```
+
+To recreate this project with the same configuration:
+
+```sh
+# recreate this project
+npx sv@1.9.0 create --template minimal --no-types --install npm .
+```
+
+## Adding features
+
+Add features to your project with `sv add`:
+
+```sh
+npx sv add
+```
+
+For example, to add Tailwind CSS:
+
+```sh
+npx sv add tailwindcss
+```
+
+## Developing
+
+Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+
+```sh
+npm run dev
+
+# or start the server and open the app in a new browser tab
+npm run dev -- --open
+```
+
+## Building
+
+To create a production version of your app:
+
+```sh
+npm run build
+```
+
+You can preview the production build with `npm run preview`.

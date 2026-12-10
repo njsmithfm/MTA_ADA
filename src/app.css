@@ -1,0 +1,65 @@
+@import url("/static/portfolio.css");
+@import url("/static/responsivity.css");
+
+body {
+  min-width: 320px;
+}
+.tagline {
+  margin-top: 1rem;
+  margin-left: 0.25rem;
+  font-size: 0.85rem;
+  font-style: italic;
+}
+.legacy-document {
+  width: 100%;
+}
+.legacy-document .about-content {
+  width: 100%;
+}
+.content > .about-text,
+.content > .legacy-mta {
+  width: 100%;
+  margin-top: 4rem;
+  padding: 2rem;
+}
+.content > .about-text {
+  flex: 1 1 55%;
+}
+.technology-list {
+  max-width: 85%;
+  margin-top: 0.5rem;
+  margin-left: 0.5rem;
+  color: #666;
+  font-size: 0.75rem;
+  font-style: italic;
+  line-height: 1.45;
+}
+.feed .technology-list {
+  display: none;
+}
+.title:hover {
+  color: rgb(255, 0, 212);
+}
+.feed .title {
+  padding-top: 0;
+  font-size: 1.75rem;
+}
+.feed blockquote.blockquote-desktop img {
+  margin-right: 2px;
+}
+.footer_socials a {
+  color: #000;
+}
+.footer_socials svg {
+  display: block;
+}
+
+@media (max-width: 1000px) {
+  .content > .about-text,
+  .content > .legacy-mta {
+    margin-top: 0;
+  }
+  .feed h3.title {
+    font-size: 1rem;
+  }
+}
