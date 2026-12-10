@@ -17,17 +17,12 @@
 </svelte:head>
 <SiteShell {title}>
   <div class="mta">
-    <div style="display: inline-flex; justify-content: space-between">
-      <h1>Assessing MTA Accessibility</h1>
-    </div>
-    <div
-      style="font-size: 0.875rem; font-style: italic"
-      class="about-text-list-items"
-    >
+    <h1>Assessing MTA Accessibility</h1>
+    <div class="about-text-list-items technologies">
       <strong>Technologies:</strong> Python, Datawrapper, YAML, GitHub Actions
     </div>
-    <div class="text" style="margin-left: 1.2rem">
-      <address style="margin: 0 0.25rem; font-size: 0.775rem">
+    <div class="project-credits">
+      <address>
         This project has benefitted from Ben Welsh's many excellent tutorials,
         namely
         <a href="https://palewi.re/docs/first-automated-chart/" target="_blank">
@@ -48,8 +43,8 @@
       </address>
     </div>
 
-    <p style="margin-top: 1rem">
-      <strong style="font-weight: 600">My dad's in a wheelchair.</strong>
+    <p>
+      <strong class="intro-emphasis">My dad's in a wheelchair.</strong>
       Which means that if he were ever to visit me in NYC, I'd have to think through
       ways for us to get around easily. Knowing that MTA data is often publicly avaialable,
       I took the opportunity to build a data-dashboard-story summarizing the day-to-day
@@ -68,10 +63,6 @@
         id="datawrapper-chart-SmHQc"
         src="https://datawrapper.dwcdn.net/SmHQc/6/"
         scrolling="no"
-        frameborder="0"
-        style="border: none"
-        width="800"
-        height="504"
         data-external="1"
       ></iframe>
     </div>
@@ -80,7 +71,7 @@
       However, there is split opinion on these figures. Proportionally, all
       boroughs do perform consistently above 90% in the above graph, with an
       upward trend since around 2020.<sup>
-        <a href="#fn-1" style="text-decoration: none">1</a>
+        <a class="footnote-ref" href="#fn-1">1</a>
       </sup>
       This is promising, sure, but many still
       <a
@@ -101,7 +92,7 @@
       a wheelchair won't be able to get to their train.
     </p>
 
-    <div class="layout" style="margin: 0">
+    <div class="layout">
       <div class="top-chart">
         <div id="datawrapper-vis-9oGDF">
           <noscript>
@@ -114,14 +105,7 @@
       </div>
 
       <div class="small-multiples">
-        <h2
-          style="
-                  margin-top: 0;
-                  padding-top: 0;
-                  font-size: 1.5rem;
-                  font-weight: 600;
-                "
-        >
+        <h2 class="trends-title">
           12-Month Operability Trends
         </h2>
 
@@ -177,7 +161,7 @@
       </a>
       "over 80% of New York City's subway stations (360 out of 427) are not equipped
       with any vertical accessibility, other than stairs."<sup>
-        <a href="#fn-2" style="text-decoration: none">2</a>
+        <a class="footnote-ref" href="#fn-2">2</a>
       </sup>
     </p>
 
@@ -196,7 +180,6 @@
           aria-label="Area Chart"
           src="https://datawrapper.dwcdn.net/26ViL/1/?embed=yes"
           scrolling="no"
-          frameborder="0"
           data-external="1"
         >
         </iframe>
@@ -208,7 +191,6 @@
           aria-label="Grouped column chart"
           src="https://datawrapper.dwcdn.net/sREHy/4/?embed=yes"
           scrolling="no"
-          frameborder="0"
           data-external="1"
         >
         </iframe>
@@ -243,126 +225,3 @@
     </div>
   </div>
 </SiteShell>
-
-<style>
-  .mta {
-    font-size: 1rem; /* slightly smaller base font */
-    line-height: 1.5;
-    padding: 0 0 6rem; /* keep full-width navigation and clear the footer */
-    margin-top: 5.5rem;
-  }
-  p,
-  a,
-  address,
-  sup p {
-    margin-left: 0;
-    margin-right: 0;
-  }
-  iframe {
-    margin: 0;
-    display: block;
-    border: none;
-    box-sizing: border-box;
-  }
-  a {
-    color: inherit;
-    text-decoration: underline;
-  }
-  .layout {
-    display: flex;
-    gap: 20px;
-    margin: 0 auto;
-  }
-  .top-chart {
-    border: black solid 1px;
-    border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    padding: 12px;
-    height: auto;
-    margin: 1.5rem 0;
-  }
-  #hero-chart {
-    width: 100%;
-  }
-  .small-multiples {
-    flex: 0 0 40%;
-    display: flex;
-    flex-direction: column;
-    gap: 15px;
-
-    margin: 1.5rem 0;
-  }
-  .chart {
-    border: black solid 1px;
-    border-radius: 8px;
-    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
-    overflow: hidden !important;
-    padding: 12px;
-    height: auto;
-  }
-  .small-multiples iframe {
-    max-height: 120px;
-    overflow: hidden;
-  }
-  p {
-    margin-top: 1rem;
-    font-size: 1.15rem;
-    line-height: 1.65rem;
-  }
-  .side-by-side {
-    display: flex;
-    gap: 20px;
-    flex-wrap: wrap;
-    justify-content: center;
-  }
-  .side-by-side .top-chart {
-    height: 450px;
-  }
-  .side-by-side .top-chart iframe {
-    height: 100%;
-  }
-  .footnotes {
-    font-size: 0.65rem;
-    opacity: 0.8;
-    line-height: 0;
-  }
-  @media screen and (max-width: 768px) {
-    p,
-    address,
-    .layout,
-    .side-by-side {
-      flex-direction: column;
-      gap: 1rem;
-    }
-    .top-chart,
-    .chart {
-      width: 100%;
-      height: auto;
-      padding: 0.8rem;
-    }
-    .top-chart iframe,
-    .chart iframe {
-      width: 100% !important;
-      max-height: 500px;
-    }
-    #hero-chart {
-      padding: 0;
-    }
-    #hero-chart iframe {
-      height: 300px;
-    }
-    .small-multiples {
-      flex: 1 1 auto;
-      max-width: 100%;
-    }
-    .small-multiples h2 {
-      font-size: 1.3rem;
-      margin-bottom: 0.5rem;
-    }
-    sup {
-      font-size: 0.55rem;
-      opacity: 80%;
-      line-height: 0rem;
-    }
-  }
-</style>

@@ -1,54 +1,36 @@
-# sv
+# MTA Accessibility Dashboard
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+A static SvelteKit page presenting New York City subway accessibility and
+equipment operability charts. Data visualizations are hosted by Datawrapper;
+the weekly updater refreshes four borough and one systemwide trend chart using
+NYC Open Data.
 
-## Creating a project
+## Website
 
-If you're seeing this, you've probably already done this step. Congrats!
-
-```sh
-# create a new project
-npx sv create my-app
-```
-
-To recreate this project with the same configuration:
+Install the JavaScript dependencies and start the local development server:
 
 ```sh
-# recreate this project
-npx sv@1.9.0 create --template minimal --no-types --install npm .
-```
-
-## Adding features
-
-Add features to your project with `sv add`:
-
-```sh
-npx sv add
-```
-
-For example, to add Tailwind CSS:
-
-```sh
-npx sv add tailwindcss
-```
-
-## Developing
-
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
-
-```sh
+npm ci
 npm run dev
-
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
 ```
 
-## Building
+Create a static production build with `npm run build`. The `deploy-site`
+GitHub Actions workflow publishes the generated `build/` directory to GitHub
+Pages when changes are pushed to `main`.
 
-To create a production version of your app:
+## Chart updates
+
+The `weekly-update` GitHub Actions workflow runs every Monday and can also be
+started manually. It fetches the latest MTA data from NYC Open Data and updates
+the Datawrapper charts. The workflow requires a `DATAWRAPPER_TOKEN` repository
+secret.
+
+To run the updater locally, install [uv](https://docs.astral.sh/uv/), set
+`DATAWRAPPER_TOKEN` in your environment (or in a local `.env` file), then run:
 
 ```sh
-npm run build
+uv sync --locked
+uv run --locked python updateCharts.py
 ```
 
-You can preview the production build with `npm run preview`.
+The `MTA_reports/` directory contains source reports and reference documents.

@@ -1,5 +1,5 @@
 <script>
-  let { title = "NJ Smith" } = $props();
+  let { title = "NJ Smith", children } = $props();
 </script>
 
 <svelte:head>
@@ -15,7 +15,7 @@
     </p>
   </aside>
 
-  <main class="content"><slot /></main>
+  <main class="content">{@render children()}</main>
 
   <aside class="sidebar right">
     <nav class="nav" aria-label="Primary navigation">
@@ -37,9 +37,6 @@
       <a href="mailto:njsmith.fm@proton.me" aria-label="Email me">
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          width="16"
-          height="16"
-          fill="currentColor"
           viewBox="0 0 16 16"
         >
           <path
@@ -55,9 +52,6 @@
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          width="16"
-          height="16"
-          fill="currentColor"
           viewBox="0 0 16 16"
         >
           <path
@@ -73,9 +67,6 @@
       >
         <svg
           xmlns="http://www.w3.org/2000/svg"
-          width="16"
-          height="16"
-          fill="currentColor"
           viewBox="0 0 16 16"
         >
           <path

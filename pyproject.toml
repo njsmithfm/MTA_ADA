@@ -1,24 +1,18 @@
 [project]
 name = "mta-ada"
 version = "0.1.0"
-description = "Add your description here"
+description = "Updates MTA accessibility charts in Datawrapper"
 readme = "README.md"
 authors = [
     { name = "NJ Smith", email = "134447517+njsmithfm@users.noreply.github.com" }
 ]
 requires-python = ">=3.15"
 dependencies = [
-    "dotenv>=0.9.9",
-    "ipykernel>=7.4.0",
-    "jupyter>=1.1.1",
+    "python-dateutil>=2.9.0.post0",
+    "python-dotenv>=1.0.0",
     "pandas>=3.1.2",
     "requests>=2.34.2",
-    "ruff>=0.17.6",
 ]
 
-[project.scripts]
-mta-ada = "mta_ada:main"
-
-[build-system]
-requires = ["uv_build>=0.13.9,<0.14.0"]
-build-backend = "uv_build"
+[tool.uv]
+package = false
