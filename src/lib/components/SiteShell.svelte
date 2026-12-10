@@ -4,7 +4,7 @@
 
 <svelte:head>
   <title>{title} | NJ Smith</title>
-  <link rel="icon" href="./assets/favicon.svg" type="image/x-icon" />
+  <link rel="icon" href="favicon.svg" type="image/x-icon" />
 </svelte:head>
 
 <div class="wrapper">
