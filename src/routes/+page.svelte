@@ -133,9 +133,7 @@
         have alleged that
       </a>
       "nearly 80% of New York City's subway stations (360 out of 472) are not equipped
-      with any vertical accessibility, other than stairs."<sup>
-        <a class="footnote-ref" href="#fn-2">2</a>
-      </sup>
+      with any vertical accessibility, other than stairs."
     </p>
 
     <p>
@@ -146,6 +144,7 @@
       "most third-party elevators" are simply excluded from the count. This
       means the numbers shown may already be inflated on first impression.
     </p>
+
     <div class="side-by-side">
       <div class="top-chart">
         <iframe
@@ -193,8 +192,6 @@
         City subway, and so the MTA does not include it in their equipment operability
         data.
       </sup>
-
-      <sup id="fn-2"><strong>2.</strong> From a 2018 complaint.</sup>
     </div>
 
     <hr style="margin-top:1.5rem" />
